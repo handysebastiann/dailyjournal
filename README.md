@@ -1,4 +1,4 @@
-# Tugas Pemrograman Berbasis Web — Pertemuan Minggu 13 (Materi 13: Set Up with Git and GitHub)
+# Tugas Pemrograman Berbasis Web — Pertemuan Minggu 13 (Materi 13: Set Up with Git and GitHub & Web Hosting)
 
 ## Identitas Mahasiswa
 
@@ -8,15 +8,15 @@
 | **NIM** | A11.2025.16290 |
 | **Kelas** | A11.43UG1 |
 | **Mata Kuliah** | PEMROGRAMAN BERBASIS WEB |
-| **Pertemuan** | Minggu 13 — Materi 13: Set Up with Git and GitHub |
+| **Pertemuan** | Minggu 13 — Set Up with Git and GitHub & Web Hosting (InfinityFree) |
 
 ## Deskripsi Projek
 
-Website **My Daily Journal** yang dikelola menggunakan *version control* **Git** dan di-*hosting* pada repositori **GitHub**. Pada pertemuan ini projek disiapkan (*set up*) agar perubahan kode dapat dicatat melalui *commit*, dikelola dengan *branch*, dan disinkronkan ke repositori *remote* GitHub. Aplikasi menggunakan PHP dan database MySQL (`webdailyjournal`).
+Website **My Daily Journal** (PHP & MySQL) yang disimpan pada repositori **GitHub** dengan Git, lalu di-*hosting* secara gratis di **InfinityFree**.
 
 ## Preview
 
-Website dapat diakses melalui: [http://bastiandailyjournal.free.nf](http://bastiandailyjournal.free.nf)
+Website: [http://bastiandailyjournal.free.nf](http://bastiandailyjournal.free.nf)
 
 ### Credential Demo
 
@@ -27,13 +27,9 @@ Website dapat diakses melalui: [http://bastiandailyjournal.free.nf](http://basti
 
 ## Penugasan
 
-1. **Instalasi & Konfigurasi Git**
-   - Memasang Git dan mengatur identitas pengguna (`git config --global user.name` dan `user.email`).
-2. **Inisialisasi Repositori Lokal**
-   - Menjalankan `git init` pada direktori projek, lalu menambahkan file dengan `git add` dan menyimpannya dengan `git commit`.
-3. **Pembuatan Repositori GitHub**
-   - Membuat repositori baru di GitHub sebagai *remote* penyimpanan projek.
-4. **Sinkronisasi ke GitHub**
-   - Menghubungkan repositori lokal ke GitHub dengan `git remote add origin` dan mengunggah kode menggunakan `git push`.
-5. **Pengelolaan Perubahan**
-   - Mencatat perubahan projek secara berkala melalui *commit* dan memantau riwayatnya dengan `git log` serta `git status`.
+1. **Set Up Git dan GitHub**
+   - Install Git, membuat akun GitHub, dan membuat repositori `dailyjournal`.
+   - Mengatur konfigurasi Git (`user.name`, `user.email`), menghubungkan repositori lokal ke GitHub dengan `git remote add origin`, lalu mengunggah kode dengan `git add`, `git commit`, dan `git push`.
+2. **Web Hosting di InfinityFree**
+   - Membuat akun dan *hosting* gratis, lalu mengunggah file website ke folder `htdocs` (gambar di folder `img`).
+   - Membuat database MySQL, mengimpor file `.sql`, dan menyesuaikan `koneksi.php` dengan nama database, user, password, dan host dari InfinityFree.
